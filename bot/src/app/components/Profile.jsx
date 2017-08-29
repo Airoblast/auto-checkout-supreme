@@ -61,7 +61,7 @@ class Profile extends Component {
           open={this.state.createModalOpen}
           title="Create a new profile"
           modal={false}
-          onRequestClose={this.handleClose}
+          onRequestClose={() => this.requestCloseModal()}
         >
           <ProfileCreateForm
             onSubmit={data => this.handleSubmit(data)}
